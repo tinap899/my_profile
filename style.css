@@ -1,0 +1,55 @@
+body{
+	background-color: #F6FFDC;
+	color: #2845D6;
+	font-family: Helvetica;
+	letter-spacing: 1px;
+	font-size: 25px;
+	width: 500px;
+	margin: 40px auto;
+}
+
+
+h1{
+	color: #F9B2D7;
+	font-family: Arial;
+	font-weight: 500;
+	
+}
+
+a{
+	text-decoration: none;
+	color: #AD49E1;
+}
+
+p{
+	color:#0D1A63;
+	text-justify:center;
+	text-justify: text-justify;
+	
+}
+
+div{
+	background:whitesmoke ;
+	border: 4px solid grey;
+	margin: 100px auto;
+}
+
+#banner h1{
+	color: darkgoldenrod;
+}
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+ }
+
+.card-white {
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin: 20px 0;
+}
+
+
